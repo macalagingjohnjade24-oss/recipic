@@ -3,7 +3,7 @@
 - **Application:** Recipic (Native Android Application, Package ID `com.recipic.app`)
 - **Publisher / Developer:** John Jade L. Macalaging
 - **Privacy & Support Email:** macalagingjohnjade24@gmail.com
-- **Hosted Public URL:** `[PENDING_STEP_2: Insert Live HTTPS URL after deploying backend /privacy]`
+- **Hosted Public URL:** `https://recipic-kzn4.onrender.com/privacy`
 - **Effective Date:** December 13, 2026
 
 > Deployable HTML version: `native-android/public-web/privacy-policy.html` (also served at `GET /privacy` by the Recipic Express backend once deployed over HTTPS).

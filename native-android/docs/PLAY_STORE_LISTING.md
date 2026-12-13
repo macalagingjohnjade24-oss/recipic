@@ -14,8 +14,8 @@ All copy below accurately describes **implemented Recipic features only** (no fa
 - **Additional In-App Supported Languages:** Tagalog / Filipino (`tl`), Cebuano / Bisaya (`ceb`)
 - **Developer / Publisher Name:** `John Jade L. Macalaging`
 - **Support Contact Email:** `macalagingjohnjade24@gmail.com`
-- **Website (Optional):** Leave blank or insert your live backend/web URL
-- **Privacy Policy URL (Required):** `[PENDING_STEP_2: https://<your-deployed-backend>/privacy]`
+- **Website (Optional):** `https://recipic-kzn4.onrender.com`
+- **Privacy Policy URL (Required):** `https://recipic-kzn4.onrender.com/privacy`
 
 ---
 
