@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — Recipic</title>
+  <style>
+    :root {
+      --bg: #ffffff;
+      --surface: #f7f7f7;
+      --ink: #1a1a1a;
+      --sub: #5c5c5c;
+      --accent: #cc4400;
+      --orange: #ff5500;
+      --tint: #fff1e8;
+      --line: #ebebeb;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0f0f0f;
+        --surface: #1b1b1b;
+        --ink: #f5f5f5;
+        --sub: #b0b0b0;
+        --accent: #ff7a33;
+        --orange: #ff6a1a;
+        --tint: #2a180d;
+        --line: #292929;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Inter", "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--ink);
+      line-height: 1.65;
+    }
+    main {
+      max-width: 780px;
+      margin: 0 auto;
+      padding: 40px 20px 64px;
+    }
+    .eyebrow {
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--accent);
+      margin-bottom: 8px;
+    }
+    h1 { font-size: 32px; line-height: 1.2; margin: 0 0 12px; }
+    h2 { font-size: 20px; margin: 32px 0 10px; }
+    p, li { color: var(--sub); font-size: 15px; }
+    ul { padding-left: 20px; }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: 16px;
+      padding: 18px 20px;
+      margin: 18px 0;
+    }
+    .callout {
+      background: var(--tint);
+      border: 1px solid var(--orange);
+      border-radius: 16px;
+      padding: 16px 20px;
+      margin: 20px 0;
+    }
+    .callout strong { color: var(--ink); }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 16px 0;
+      font-size: 14px;
+    }
+    th, td {
+      border: 1px solid var(--line);
+      padding: 10px 12px;
+      text-align: left;
+      vertical-align: top;
+      color: var(--sub);
+    }
+    th {
+      background: var(--surface);
+      color: var(--ink);
+      font-weight: 600;
+    }
+    a { color: var(--accent); }
+    footer {
+      margin-top: 48px;
+      padding-top: 20px;
+      border-top: 1px solid var(--line);
+      font-size: 13px;
+      color: var(--sub);
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <div class="eyebrow">Recipic · Legal &amp; Privacy</div>
+    <h1>Privacy Policy</h1>
+    <p>
+      <strong>Application:</strong> Recipic (Android package <code>com.recipic.app</code>)<br />
+      <strong>Publisher / Developer:</strong> John Jade L. Macalaging<br />
+      <strong>Privacy Contact Email:</strong> macalagingjohnjade24@gmail.com<br />
+      <strong>Effective Date:</strong> December 13, 2026
+    </p>
+
+    <div class="callout">
+      <strong>Summary:</strong> Recipic does not require user accounts, does not show ads, and does not sell personal data. Your cooking preferences, saved recipes, scan history, and AI chat threads are stored locally on your Android device. Food photos and cooking prompts are sent over HTTPS to Recipic's backend solely to provide AI food recognition, recipe generation, AI chat, cooking video discovery, and optional AI safety reporting.
+    </div>
+
+    <h2>1. No Account Required</h2>
+    <p>
+      Recipic works immediately without login, registration, email verification, or password creation. You do not need to share your real name, phone number, address, or payment details to use the app.
+    </p>
+
+    <h2>2. Data Stored Locally on Your Device</h2>
+    <p>
+      The following information is stored locally in Recipic's private on-device SQLite (Room) database and app-private storage so the app works reliably offline:
+    </p>
+    <ul>
+      <li><strong>Profile &amp; Cooking Preferences:</strong> Optional nickname, optional profile photo (kept strictly on your device and never uploaded to Recipic servers), cooking experience level, dietary preferences, food allergies/restrictions, preferred language (English, Tagalog, or Cebuano), default servings, appearance mode, and notification/sound preferences.</li>
+      <li><strong>Saved Recipes &amp; Scan History:</strong> Recipes you choose to save, cooking timer progress, and photographs of scanned dishes copied to app-private storage so you can revisit them.</li>
+      <li><strong>AI Chat Conversations:</strong> Your chat messages, assistant replies, and cached dish photo attribution metadata.</li>
+    </ul>
+
+    <h2>3. Data Processed Over HTTPS for App Features</h2>
+    <table>
+      <thead>
+        <tr>
+          <th>Feature</th>
+          <th>Data Sent Over HTTPS</th>
+          <th>Purpose</th>
+          <th>Third-Party Service</th>
+          <th>Server Retention</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>AI Food Scanning</td>
+          <td>Resized food photo (JPEG/PNG/WebP) and language code</td>
+          <td>Identify the dish and visible ingredients</td>
+          <td>Google Gemini API (via Recipic backend)</td>
+          <td>Transient in memory; photos are not stored by Recipic's backend</td>
+        </tr>
+        <tr>
+          <td>AI Recipe Generation</td>
+          <td>Confirmed dish name, servings, cooking experience, dietary preferences, allergies, language</td>
+          <td>Generate a structured beginner-friendly recipe</td>
+          <td>Google Gemini API (via Recipic backend)</td>
+          <td>Transient processing only</td>
+        </tr>
+        <tr>
+          <td>AI Cooking Assistant</td>
+          <td>User question, recent conversation turns (up to 12), optional nickname, cooking preferences, allergies, language, active recipe context</td>
+          <td>Answer cooking questions with multi-turn context</td>
+          <td>Google Gemini API (via Recipic backend)</td>
+          <td>Transient processing only</td>
+        </tr>
+        <tr>
+          <td>YouTube Cooking Videos</td>
+          <td>Dish name or cooking search query and language</td>
+          <td>Find real cooking tutorials and play embedded videos</td>
+          <td>YouTube Data API v3 &amp; YouTube Embedded IFrame Player (Google)</td>
+          <td>Short-lived query response cache on backend (default 10 minutes); embedded video playback is subject to Google/YouTube's Privacy Policy</td>
+        </tr>
+        <tr>
+          <td>Dish Photo Discovery</td>
+          <td>Recommended dish name and ingredient/category keywords</td>
+          <td>Retrieve licensed food photographs with creator attribution</td>
+          <td>Wikimedia Commons API (and optionally Pixabay API if enabled on server)</td>
+          <td>Public food photo cache (24 hours)</td>
+        </tr>
+        <tr>
+          <td>AI Content Safety Reports (Optional)</td>
+          <td>Report category, content type (chat or recipe), brief AI excerpt (up to 500 chars), optional user note, dish name, language, app version</td>
+          <td>Review and improve AI safety and food-safety guardrails</td>
+          <td>Recipic backend only (no third-party sharing)</td>
+          <td>Stored in backend report log without IP address, nickname, or device identifiers until reviewed/deleted</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <h2>4. Device Permissions</h2>
+    <ul>
+      <li><strong>Camera (<code>android.permission.CAMERA</code>):</strong> Optional. Requested only when you choose to take a food photo inside Scan. You can deny camera permission and still choose photos via the system Photo Picker or browse recipes manually.</li>
+      <li><strong>Internet (<code>android.permission.INTERNET</code>):</strong> Used for HTTPS communication with Recipic's AI/video backend and the official YouTube embedded player.</li>
+      <li><strong>Photos / Gallery:</strong> Uses the privacy-preserving Android system Photo Picker so Recipic only receives the single image you explicitly select — without requesting broad photo library or storage permissions.</li>
+    </ul>
+
+    <h2>5. Third-Party Services &amp; Links</h2>
+    <p>
+      Recipic relies on Google Gemini API, YouTube Data API v3 / YouTube Embedded Player, and Wikimedia Commons (and optionally Pixabay) to deliver AI cooking assistance, cooking tutorials, and food photography. When you watch an embedded YouTube video or tap "Watch on YouTube", your interaction with YouTube is governed by the
+      <a href="https://policies.google.com/privacy" rel="noopener noreferrer">Google Privacy Policy</a> and
+      <a href="https://www.youtube.com/t/terms" rel="noopener noreferrer">YouTube Terms of Service</a>.
+      Recipic does not integrate advertising SDKs, data brokers, or cross-app tracking SDKs.
+    </p>
+
+    <h2>6. Children's Privacy</h2>
+    <p>
+      Recipic is designed for general home cooks and is not directed to children under 13 (or the minimum digital consent age in your country). Because Recipic does not create user accounts or collect persistent personal identifiers, we do not knowingly collect personal information from children.
+    </p>
+
+    <h2>7. Your Choices &amp; Data Deletion</h2>
+    <div class="card">
+      <ul>
+        <li><strong>Delete local data in-app:</strong> Open <em>Profile</em> to clear scan history or reset preferences, open <em>My Recipes</em> to remove saved recipes, or open <em>AI Chat</em> menu to clear or delete conversations.</li>
+        <li><strong>Remove all on-device data:</strong> Uninstalling Recipic or clearing Android App Storage immediately removes the local database and all app-private photos.</li>
+        <li><strong>AI safety report deletion:</strong> If you submitted an AI safety report and wish to request its removal, email your report reference ID (e.g., <code>rpt_...</code>) to <strong>macalagingjohnjade24@gmail.com</strong>.</li>
+      </ul>
+    </div>
+
+    <h2>8. Security</h2>
+    <p>
+      All production network communication between the Recipic Android application and Recipic's backend is encrypted in transit using HTTPS/TLS. Third-party API keys are stored strictly on the backend server and are never embedded inside the Android app.
+    </p>
+
+    <h2>9. Changes to This Privacy Policy</h2>
+    <p>
+      We may update this Privacy Policy as Recipic evolves. Material updates will be reflected by updating the effective date on this page and in the application release notes.
+    </p>
+
+    <h2>10. Contact</h2>
+    <p>
+      For privacy questions or deletion requests, contact:<br />
+      <strong>John Jade L. Macalaging</strong><br />
+      Email: <a href="mailto:macalagingjohnjade24@gmail.com">macalagingjohnjade24@gmail.com</a>
+    </p>
+
+    <footer>
+      Recipic · Android Application (<code>com.recipic.app</code>) · <a href="terms-of-use.html">Terms of Use</a>
+    </footer>
+  </main>
+</body>
+</html>

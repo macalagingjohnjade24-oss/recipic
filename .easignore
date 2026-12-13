@@ -1,0 +1,31 @@
+# EAS Build upload ignore rules (excludes dependencies, secrets, native dirs, and backend server)
+node_modules/
+.expo/
+dist/
+web-build/
+expo-env.d.ts
+
+.kotlin/
+*.orig.*
+*.jks
+*.p8
+*.p12
+*.key
+*.mobileprovision
+*.pem
+
+.metro-health-check*
+npm-debug.*
+yarn-debug.*
+yarn-error.*
+.DS_Store
+*.tsbuildinfo
+
+.env
+.env*.local
+
+# Exclude Express backend server, backend secrets, and backend image cache from mobile build archive
+backend/
+
+/ios
+/android

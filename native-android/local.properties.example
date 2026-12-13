@@ -1,0 +1,10 @@
+# Copy to local.properties after Android Studio installs the Android SDK.
+# Android Studio normally creates local.properties automatically when you open this folder.
+sdk.dir=C\:\\Users\\Administrator\\AppData\\Local\\Android\\Sdk
+
+# Optional: override the local LAN Express backend URL for debug builds without editing gradle.properties.
+# RECIPIC_DEBUG_API_BASE_URL=http://192.168.254.161:4000
+
+# Required for live AI/YouTube/image calls in release builds: supply your deployed HTTPS backend URL.
+# Must use https:// (cleartext HTTP is prohibited in release builds).
+# RECIPIC_RELEASE_API_BASE_URL=https://your-deployed-recipic-backend.example.com

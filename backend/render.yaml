@@ -1,0 +1,35 @@
+# Render Blueprint for Recipic Production Backend
+# Deploy via Render Dashboard -> Blueprints -> Connect Repository -> Set rootDir to backend
+# IMPORTANT: Set GEMINI_API_KEY and YOUTUBE_API_KEY manually in Render Environment settings (sync: false).
+
+services:
+  - type: web
+    name: recipic-backend
+    runtime: node
+    region: singapore
+    plan: starter
+    buildCommand: npm install && npm run build
+    startCommand: node dist/server.js
+    healthCheckPath: /api/health
+    autoDeploy: true
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: TRUST_PROXY_HOPS
+        value: "1"
+      - key: GEMINI_API_KEY
+        sync: false
+      - key: GEMINI_MODEL
+        value: gemini-3.5-flash-lite
+      - key: GEMINI_CHAT_MODEL
+        value: gemini-3.5-flash-lite
+      - key: YOUTUBE_API_KEY
+        sync: false
+      - key: PIXABAY_API_KEY
+        sync: false
+      - key: MAX_CONCURRENT_AI_REQUESTS
+        value: "6"
+      - key: DAILY_AI_REQUEST_LIMIT
+        value: "1500"
+      - key: ALLOWED_ORIGINS
+        value: "*"

@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Exact Figma P-lens symbol from assets/logo/recipic-symbol.svg (Dark surface) -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <group
+        android:scaleX="1.85"
+        android:scaleY="1.85"
+        android:translateX="24.4"
+        android:translateY="24.4">
+        <path
+            android:fillColor="#FFFFFF"
+            android:pathData="M10.6667,8.53333C10.6667,7.06057 9.47276,5.86667 8,5.86667C6.52724,5.86667 5.33333,7.06057 5.33333,8.53333V25.6C5.33333,27.0728 6.52724,28.2667 8,28.2667C9.47276,28.2667 10.6667,27.0728 10.6667,25.6V8.53333Z" />
+        <path
+            android:fillColor="#00000000"
+            android:pathData="M26.1333,15.4667C26.1333,19.5904 22.7904,22.9333 18.6667,22.9333C14.5429,22.9333 11.2,19.5904 11.2,15.4667C11.2,11.3429 14.5429,8 18.6667,8C22.7904,8 26.1333,11.3429 26.1333,15.4667Z"
+            android:strokeWidth="4.26667"
+            android:strokeColor="#FFFFFF" />
+        <path
+            android:fillColor="#F24E0F"
+            android:pathData="M18.6667,19.2C20.7285,19.2 22.4,17.5285 22.4,15.4667C22.4,13.4048 20.7285,11.7333 18.6667,11.7333C16.6048,11.7333 14.9333,13.4048 14.9333,15.4667C14.9333,17.5285 16.6048,19.2 18.6667,19.2Z" />
+        <path
+            android:fillColor="#FFFFFF"
+            android:pathData="M17.3333,15.4667C18.0697,15.4667 18.6667,14.8697 18.6667,14.1333C18.6667,13.397 18.0697,12.8 17.3333,12.8C16.597,12.8 16,13.397 16,14.1333C16,14.8697 16.597,15.4667 17.3333,15.4667Z" />
+        <path
+            android:fillColor="#F24E0F"
+            android:pathData="M27.2,7.2C28.2309,7.2 29.0667,6.36426 29.0667,5.33333C29.0667,4.3024 28.2309,3.46667 27.2,3.46667C26.1691,3.46667 25.3333,4.3024 25.3333,5.33333C25.3333,6.36426 26.1691,7.2 27.2,7.2Z" />
+    </group>
+</vector>

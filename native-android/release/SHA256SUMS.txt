@@ -1,0 +1,3 @@
+﻿f3375fdb2461aea694d62145a79138de3bd94156219c9d486c6c02be9dc5b264  app-debug.apk  # Debug APK (47470398 bytes)
+ee1a288427da96c115d2bfa544f53d28fcca35dd5e826a8619ed018b40e04f76  app-release-unsigned.apk  # Release APK (unsigned) (27267568 bytes)
+815a8a798e3f4f082bb2f8cd3fd6789247f6c214fbe414604fd0e62e1f961cac  app-release-unsigned.aab  # Release AAB (unsigned) (30345512 bytes)
